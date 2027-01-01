@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="hint_page">Šipkami skáčete po stránce. Podržené OK zapne ukazovátko, podržené Zpět nabídku.</string>
+    <string name="menu_title">Nabídka</string>
+    <string name="menu_player">Jen přehrávač</string>
+    <string name="menu_page">Celá stránka (přihlášení, souhlas)</string>
+    <string name="menu_pointer">Ukazatel (když skákání nestačí)</string>
+    <string name="menu_next">Další kanál</string>
+    <string name="menu_previous">Předchozí kanál</string>
+    <string name="menu_favorite">Přidat do oblíbených</string>
+    <string name="menu_unfavorite">Odebrat z oblíbených</string>
+    <string name="menu_reload">Obnovit stránku</string>
+    <string name="blocked_redirect">Vistio zablokovalo odchod mimo web stanice.</string>
+    <string name="web_unavailable">V zařízení není dostupný Android System WebView.</string>
+    <string name="web_crashed">Stránce došla paměť nebo spadla. Zkuste ji otevřít znovu.</string>
+    <string name="loading_player">Připravuji přehrávač…</string>
+    <string name="menu_channels">Seznam kanálů</string>
+    <string name="menu_to_vistio">Domů (Vistio)</string>
+    <string name="menu_exit">Ukončit aplikaci</string>
+    <string name="strip_live">Živé vysílání</string>
+    <string name="video_title">Video</string>
+    <string name="state_paused">▶  OK přehrát</string>
+    <string name="state_playing">❚❚  OK pauza</string>
+    <string name="seek_back">« 15 s</string>
+    <string name="seek_forward">15 s »</string>
+    <string name="page_error">Stránku se nepodařilo načíst. Zkontrolujte internet.</string>
+    <string name="retry">Zkusit znovu</string>
+    <string name="back">Zpět</string>
+    <string name="badge_live">ŽIVĚ</string>
+</resources>
